@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invitación Súper 🎉</title>
+
+<style>
+body {
+margin:0;
+font-family: Impact, Arial Black, sans-serif;
+background: linear-gradient(135deg, #ff0000 50%, #0033cc 50%);
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+.overlay {
+position:fixed;
+width:100%;
+height:100%;
+background: radial-gradient(circle, transparent 60%, rgba(0,0,0,0.6));
+pointer-events:none;
+}
+
+.container {
+padding:40px 20px;
+animation: zoom 1s ease-in-out;
+}
+
+@keyframes zoom {
+from { transform: scale(0.5); opacity:0; }
+to { transform: scale(1); opacity:1; }
+}
+
+h1 {
+font-size:45px;
+margin-top:40px;
+text-shadow: 3px 3px 0px black;
+}
+
+h2 {
+font-size:35px;
+color:yellow;
+text-shadow: 2px 2px 0px black;
+}
+
+p {
+font-size:22px;
+margin:10px 0;
+text-shadow: 2px 2px 0px black;
+}
+
+button {
+margin-top:20px;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:yellow;
+color:black;
+font-size:20px;
+cursor:pointer;
+transition:0.3s;
+font-weight:bold;
+}
+
+button:hover {
+transform: scale(1.15);
+background:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+<h1>🕷️ ¡ATENCIÓN HÉROES! 🕷️</h1>
+
+<h2>Fiesta de [NOMBRE]</h2>
+
+<p>📅 25 de Marzo</p>
+<p>⏰ 7:00 PM</p>
+<p>📍 Salón Multiverso</p>
+
+<button onclick="alert('¡Prepárate para la acción! 🕷️🔥')">
+CONFIRMAR ASISTENCIA
+</button>
+
+</div>
+
+</body>
+</html>
